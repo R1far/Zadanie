@@ -1,0 +1,10 @@
+C:\Users\rifar\source\repos\Zadanie\Zadanie\bin\Debug\Zadanie.exe.config
+C:\Users\rifar\source\repos\Zadanie\Zadanie\bin\Debug\Zadanie.exe
+C:\Users\rifar\source\repos\Zadanie\Zadanie\bin\Debug\Zadanie.pdb
+C:\Users\rifar\source\repos\Zadanie\Zadanie\obj\Debug\Zadanie.csproj.AssemblyReference.cache
+C:\Users\rifar\source\repos\Zadanie\Zadanie\obj\Debug\Zadanie.Form1.resources
+C:\Users\rifar\source\repos\Zadanie\Zadanie\obj\Debug\Zadanie.Properties.Resources.resources
+C:\Users\rifar\source\repos\Zadanie\Zadanie\obj\Debug\Zadanie.csproj.GenerateResource.cache
+C:\Users\rifar\source\repos\Zadanie\Zadanie\obj\Debug\Zadanie.csproj.CoreCompileInputs.cache
+C:\Users\rifar\source\repos\Zadanie\Zadanie\obj\Debug\Zadanie.exe
+C:\Users\rifar\source\repos\Zadanie\Zadanie\obj\Debug\Zadanie.pdb
